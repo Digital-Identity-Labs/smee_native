@@ -49,7 +49,7 @@ defmodule SmeeNative.MixProject do
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:excoveralls, "~> 0.18", only: [:dev, :test]},
       {:benchee, "~> 1.3", only: [:dev, :test]},
-      {:ex_doc, "~> 0.40"},
+      {:ex_doc, "~> 0.40", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev], runtime: false},
       {:doctor, "~> 0.21", only: :dev, runtime: false}
     ]
@@ -71,7 +71,6 @@ defmodule SmeeNative.MixProject do
       files: [
         "lib",
         "priv/xml_schema",
-        "priv/xslt",
         "logo.png",
         "README.md",
         "LICENSE",

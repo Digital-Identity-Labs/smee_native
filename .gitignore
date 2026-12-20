@@ -25,3 +25,4 @@ smee_native-*.tar
 /target/*
 /priv/native/*.so
 test/support/dynamic/*.xml
+/checksum-Elixir.SmeeNative.exs
