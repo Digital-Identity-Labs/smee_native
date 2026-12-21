@@ -29,6 +29,16 @@ defmodule SmeeNativeTest do
 
   describe "well_formed/1" do
 
+    ## Change when function is made more efficient - see issue #2
+    test "returns the same XML if passed valid XML" do
+      assert {:ok, "<?xml" <> _} = SmeeNative.well_formed(
+               @valid_metadata_xml
+             )
+    end
+
+    test "returns an error if XML if invalid" do
+      assert {:error, "Well-formedness error at" <> _} = SmeeNative.well_formed(@invalid_metadata_xml)
+    end
 
 
   end
