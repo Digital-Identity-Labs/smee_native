@@ -25,10 +25,12 @@ def deps do
   ]
 end
 ```
-Currently SmeeNative is installed whenever you install Smee, so there is unlikely to be a reason to do install it directly.
+SmeeNative is installed whenever you install Smee, so there is unlikely to be a reason to install it directly.
 
 Precompiled Rust NIFs should be downloaded automatically on most platforms but if that fails you can compile one locally by setting `UPPSALA_BUILD=true` before running `mix`. You'll need the basic rust toolchain to be installed.
 
+MUSL builds (suitable for Alpine Linux) are **not** currently precompiled. I can't work out how to do it. If you know how
+to do this please let me know, I'm baffled.
 
 ## Documentation
 
